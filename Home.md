@@ -1,4 +1,4 @@
-Using some awesome and popular golang library to develop modern server app.
+Using some awesome golang library to develop modern backend or cloud native app.
 
 Features:
 - [ ] toml config.
